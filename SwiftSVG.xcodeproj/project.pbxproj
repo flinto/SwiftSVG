@@ -143,6 +143,76 @@
 			remoteGlobalIDString = 39B8D88B1B3C3283009DAF60;
 			remoteInfo = SwiftSVGiOS;
 		};
+		6E33367D28F5B05D002F9627 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6E33367528F5B05D002F9627 /* SketchSync.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = 6EB119091F3E7750005FC200;
+			remoteInfo = com.flinto.SketchSyncService;
+		};
+		6E33367F28F5B05D002F9627 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6E33367528F5B05D002F9627 /* SketchSync.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = 6EB8AF2A20A37D1F00137335;
+			remoteInfo = FlintoSketchExtensions;
+		};
+		6E33368128F5B05D002F9627 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6E33367528F5B05D002F9627 /* SketchSync.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = 6EAC6C211F3E6C8400DCBE06;
+			remoteInfo = SketchSync;
+		};
+		6E33368328F5B05D002F9627 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6E33367528F5B05D002F9627 /* SketchSync.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = 6E4DF6981F3E417F006542C6;
+			remoteInfo = SketchSyncApp;
+		};
+		6E33368528F5B05D002F9627 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6E33367528F5B05D002F9627 /* SketchSync.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = 6ECA72D91F43DECD002E3B28;
+			remoteInfo = SketchSyncTests;
+		};
+		6E33368F28F5B06D002F9627 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6E33368728F5B06D002F9627 /* SketchSync.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = 6EB119091F3E7750005FC200;
+			remoteInfo = com.flinto.SketchSyncService;
+		};
+		6E33369128F5B06D002F9627 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6E33368728F5B06D002F9627 /* SketchSync.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = 6EB8AF2A20A37D1F00137335;
+			remoteInfo = FlintoSketchExtensions;
+		};
+		6E33369328F5B06D002F9627 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6E33368728F5B06D002F9627 /* SketchSync.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = 6EAC6C211F3E6C8400DCBE06;
+			remoteInfo = SketchSync;
+		};
+		6E33369528F5B06D002F9627 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6E33368728F5B06D002F9627 /* SketchSync.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = 6E4DF6981F3E417F006542C6;
+			remoteInfo = SketchSyncApp;
+		};
+		6E33369728F5B06D002F9627 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6E33368728F5B06D002F9627 /* SketchSync.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = 6ECA72D91F43DECD002E3B28;
+			remoteInfo = SketchSyncTests;
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
@@ -224,6 +294,8 @@
 		39B8D88F1B3C3283009DAF60 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = ../SwiftSVGFramework/Info.plist; sourceTree = "<group>"; };
 		39B8D8901B3C3283009DAF60 /* SwiftSVGFramework.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SwiftSVGFramework.h; sourceTree = "<group>"; };
 		66F9844A20EF511F00A2CBEF /* Unown.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Unown.swift; sourceTree = "<group>"; };
+		6E33367528F5B05D002F9627 /* SketchSync.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = SketchSync.xcodeproj; path = ../SketchSync/SketchSync.xcodeproj; sourceTree = "<group>"; };
+		6E33368728F5B06D002F9627 /* SketchSync.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = SketchSync.xcodeproj; path = ../SketchSync/SketchSync.xcodeproj; sourceTree = "<group>"; };
 		8AC4DBE91CB37EA700137DC9 /* CrossPlatform.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CrossPlatform.swift; sourceTree = "<group>"; };
 		9E245B691AAE383200472F5A /* String+Subscript.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "String+Subscript.swift"; sourceTree = "<group>"; };
 		9E245B6A1AAE383200472F5A /* UIColor+Extensions.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "UIColor+Extensions.swift"; sourceTree = "<group>"; };
@@ -469,9 +541,35 @@
 			path = SwiftSVGFramework;
 			sourceTree = "<group>";
 		};
+		6E33367628F5B05D002F9627 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6E33367E28F5B05D002F9627 /* com.flinto.SketchSyncService.xpc */,
+				6E33368028F5B05D002F9627 /* FlintoSketchExtensions.framework */,
+				6E33368228F5B05D002F9627 /* SketchSync.framework */,
+				6E33368428F5B05D002F9627 /* SketchSyncApp.app */,
+				6E33368628F5B05D002F9627 /* SketchSyncTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6E33368828F5B06D002F9627 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6E33369028F5B06D002F9627 /* com.flinto.SketchSyncService.xpc */,
+				6E33369228F5B06D002F9627 /* FlintoSketchExtensions.framework */,
+				6E33369428F5B06D002F9627 /* SketchSync.framework */,
+				6E33369628F5B06D002F9627 /* SketchSyncApp.app */,
+				6E33369828F5B06D002F9627 /* SketchSyncTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
 		9EA820571AAB15C800DEE6CA = {
 			isa = PBXGroup;
 			children = (
+				6E33367528F5B05D002F9627 /* SketchSync.xcodeproj */,
+				6E33368728F5B06D002F9627 /* SketchSync.xcodeproj */,
 				9EA820621AAB15C800DEE6CA /* SwiftSVG */,
 				17CCE7351EE64DD5007FA5AD /* SVG Extensions */,
 				39B8D88E1B3C3283009DAF60 /* Supporting Files */,
@@ -587,6 +685,16 @@
 			mainGroup = 9EA820571AAB15C800DEE6CA;
 			productRefGroup = 9EA820611AAB15C800DEE6CA /* Products */;
 			projectDirPath = "";
+			projectReferences = (
+				{
+					ProductGroup = 6E33367628F5B05D002F9627 /* Products */;
+					ProjectRef = 6E33367528F5B05D002F9627 /* SketchSync.xcodeproj */;
+				},
+				{
+					ProductGroup = 6E33368828F5B06D002F9627 /* Products */;
+					ProjectRef = 6E33368728F5B06D002F9627 /* SketchSync.xcodeproj */;
+				},
+			);
 			projectRoot = "";
 			targets = (
 				39B8D88B1B3C3283009DAF60 /* SwiftSVG */,
@@ -594,6 +702,79 @@
 			);
 		};
 /* End PBXProject section */
+
+/* Begin PBXReferenceProxy section */
+		6E33367E28F5B05D002F9627 /* com.flinto.SketchSyncService.xpc */ = {
+			isa = PBXReferenceProxy;
+			fileType = "wrapper.xpc-service";
+			path = com.flinto.SketchSyncService.xpc;
+			remoteRef = 6E33367D28F5B05D002F9627 /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		6E33368028F5B05D002F9627 /* FlintoSketchExtensions.framework */ = {
+			isa = PBXReferenceProxy;
+			fileType = wrapper.framework;
+			path = FlintoSketchExtensions.framework;
+			remoteRef = 6E33367F28F5B05D002F9627 /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		6E33368228F5B05D002F9627 /* SketchSync.framework */ = {
+			isa = PBXReferenceProxy;
+			fileType = wrapper.framework;
+			path = SketchSync.framework;
+			remoteRef = 6E33368128F5B05D002F9627 /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		6E33368428F5B05D002F9627 /* SketchSyncApp.app */ = {
+			isa = PBXReferenceProxy;
+			fileType = wrapper.application;
+			path = SketchSyncApp.app;
+			remoteRef = 6E33368328F5B05D002F9627 /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		6E33368628F5B05D002F9627 /* SketchSyncTests.xctest */ = {
+			isa = PBXReferenceProxy;
+			fileType = wrapper.cfbundle;
+			path = SketchSyncTests.xctest;
+			remoteRef = 6E33368528F5B05D002F9627 /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		6E33369028F5B06D002F9627 /* com.flinto.SketchSyncService.xpc */ = {
+			isa = PBXReferenceProxy;
+			fileType = "wrapper.xpc-service";
+			path = com.flinto.SketchSyncService.xpc;
+			remoteRef = 6E33368F28F5B06D002F9627 /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		6E33369228F5B06D002F9627 /* FlintoSketchExtensions.framework */ = {
+			isa = PBXReferenceProxy;
+			fileType = wrapper.framework;
+			path = FlintoSketchExtensions.framework;
+			remoteRef = 6E33369128F5B06D002F9627 /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		6E33369428F5B06D002F9627 /* SketchSync.framework */ = {
+			isa = PBXReferenceProxy;
+			fileType = wrapper.framework;
+			path = SketchSync.framework;
+			remoteRef = 6E33369328F5B06D002F9627 /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		6E33369628F5B06D002F9627 /* SketchSyncApp.app */ = {
+			isa = PBXReferenceProxy;
+			fileType = wrapper.application;
+			path = SketchSyncApp.app;
+			remoteRef = 6E33369528F5B06D002F9627 /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		6E33369828F5B06D002F9627 /* SketchSyncTests.xctest */ = {
+			isa = PBXReferenceProxy;
+			fileType = wrapper.cfbundle;
+			path = SketchSyncTests.xctest;
+			remoteRef = 6E33369728F5B06D002F9627 /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+/* End PBXReferenceProxy section */
 
 /* Begin PBXResourcesBuildPhase section */
 		176BC98E1EE474D100F7B54C /* Resources */ = {
