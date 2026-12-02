@@ -36,20 +36,24 @@ public extension NSBezierPath {
         get {
             let path = CGMutablePath()
             let points = NSPointArray.allocate(capacity: 3)
-            
+            defer { points.deallocate() }
+
             for i in 0 ..< self.elementCount {
                 let type = self.element(at: i, associatedPoints: points)
-                switch type {
-                case .moveTo:
+                switch type.rawValue {
+                case NSBezierPath.ElementType.moveTo.rawValue:
                     path.move(to: points[0])
-                case .lineTo:
+                case NSBezierPath.ElementType.lineTo.rawValue:
                     path.addLine(to: points[0])
-                case .curveTo:
+                case 2: // cubic curve (.curveTo / .cubicCurveTo): control1, control2, end point
                     path.addCurve(to: points[2], control1: points[0], control2: points[1])
-                case .closePath:
+                case NSBezierPath.ElementType.closePath.rawValue:
                     path.closeSubpath()
-                @unknown default:
-                    fatalError()
+                case 4: // NSBezierPath.ElementType.quadraticCurveTo (macOS 14+): control point, end point
+                    path.addQuadCurve(to: points[1], control: points[0])
+                default:
+                    // Unknown element type from a future SDK: skip it rather than crash.
+                    continue
                 }
             }
             return path
